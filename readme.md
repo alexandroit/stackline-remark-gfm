@@ -10,7 +10,7 @@
 
 **[Documentation](https://alexandro.net/docs/vanilla/remark-gfm/)** | **[npm](https://www.npmjs.com/package/@stackline/remark-gfm)** | **[Issues](https://github.com/alexandroit/stackline-remark-gfm/issues)** | **[Repository](https://github.com/alexandroit/stackline-remark-gfm)**
 
-**Current package version:** `1.0.2`
+**Current package version:** `1.0.3`
 
 ---
 
@@ -22,7 +22,7 @@
 
 | Item | Value |
 | :--- | :--- |
-| Package | `@stackline/remark-gfm@1.0.2` |
+| Package | `@stackline/remark-gfm@1.0.3` |
 | API target | `remark-gfm@3.0.1` |
 | Supported Node.js | `See supported framework requirements` |
 | License | `MIT` |
